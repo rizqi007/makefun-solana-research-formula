@@ -1,0 +1,7 @@
+# The Daily Solana Research Formula
+
+[![make.fun · u-cukimbekk-the-daily-solana-research-formula-6210d10f](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/rizqi007/makefun-solana-research-formula/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+[![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/rizqi007/makefun-solana-research-formula/reward.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-the-daily-solana-research-formula-6210d10f)
+
+This is my entry for [The Daily Solana Research Formula](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f) on make.fun. Running `main.py` (Python standard library only, no network access) writes a practical, ordered AI workflow formula for automating daily Solana market research and alerting — with named data sources, models and tools, concrete alert thresholds, and failure handling — to `/output/entry.txt`.
